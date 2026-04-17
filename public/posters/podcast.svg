@@ -1,0 +1,25 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="40" fill="#161821"/>
+  <circle cx="248" cy="178" r="166" fill="#F59E0B" fill-opacity="0.32"/>
+  <circle cx="924" cy="154" r="190" fill="#7C3AED" fill-opacity="0.12"/>
+  <rect x="96" y="102" width="1008" height="596" rx="40" fill="url(#paint0_linear)"/>
+  <rect x="174" y="168" width="380" height="468" rx="32" fill="#252C39"/>
+  <rect x="624" y="168" width="412" height="468" rx="32" fill="#202734"/>
+  <rect x="264" y="214" width="198" height="290" rx="99" fill="#F2C59A"/>
+  <rect x="732" y="214" width="196" height="290" rx="98" fill="#D8DCE7"/>
+  <rect x="548" y="268" width="108" height="242" rx="54" fill="#FF8A5B"/>
+  <rect x="536" y="314" width="132" height="24" rx="12" fill="#FFE8D8"/>
+  <rect x="274" y="544" width="182" height="22" rx="11" fill="white" fill-opacity="0.12"/>
+  <rect x="718" y="544" width="224" height="22" rx="11" fill="white" fill-opacity="0.12"/>
+  <rect x="202" y="588" width="324" height="18" rx="9" fill="white" fill-opacity="0.08"/>
+  <rect x="680" y="588" width="300" height="18" rx="9" fill="white" fill-opacity="0.08"/>
+  <text x="148" y="98" fill="white" fill-opacity="0.72" font-family="Avenir Next, sans-serif" font-size="26" letter-spacing="6">PODCAST INTERVIEW DEMO</text>
+  <text x="148" y="742" fill="white" fill-opacity="0.68" font-family="Avenir Next, sans-serif" font-size="34">Founder story / Product insight / Short-form cutdowns</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="96" y1="102" x2="1104" y2="698" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E2430"/>
+      <stop offset="1" stop-color="#11161E"/>
+    </linearGradient>
+  </defs>
+</svg>
+
